@@ -1,0 +1,24 @@
+{
+  "name": "practice-writing-unittests-harpinder-s",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cart.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hsingh1104/practice-writing-unitTests-Harpinder-S.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hsingh1104/practice-writing-unitTests-Harpinder-S/issues"
+  },
+  "homepage": "https://github.com/Hsingh1104/practice-writing-unitTests-Harpinder-S#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
